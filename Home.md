@@ -1,0 +1,113 @@
+# Rocket Pool Solidity Contracts Documentation
+
+**Welcome to my wiki for the Rocket Pool Solidity contracts.**
+
+This documentation is a work in progress, aiming to review and make notes on the functionality, structure, and intricacies of each contract within the Rocket Pool ecosystem.
+
+---
+
+## Table of Contents
+
+### **1. Storage**
+- RocketStorage
+
+### **2. Network Contracts**
+#### **Vault**
+- RocketVault
+
+#### **Tokens**
+- RocketTokenDummyRPL
+- RocketTokenRETH
+- RocketTokenRPL
+
+#### **Auction**
+- RocketAuctionManager
+
+#### **Deposit**
+- RocketDepositPool
+
+#### **Minipool**
+- RocketMinipoolDelegate
+- RocketMinipoolManager
+- RocketMinipoolQueue
+- RocketMinipoolPenalty
+
+#### **Network**
+- RocketNetworkBalances
+- RocketNetworkFees
+- RocketNetworkPrices
+- RocketNetworkPenalties
+
+#### **Rewards**
+- RocketRewardsPool
+- RocketClaimDAO
+
+#### **Node**
+- RocketNodeDeposit
+- RocketNodeManager
+- RocketNodeStaking
+
+#### **DAOs**
+- RocketDAOProposal
+- RocketDAONodeTrusted
+- RocketDAONodeTrustedProposals
+- RocketDAONodeTrustedActions
+- RocketDAONodeTrustedUpgrade
+- RocketDAONodeTrustedSettingsMembers
+- RocketDAONodeTrustedSettingsProposals
+- RocketDAONodeTrustedSettingsMinipool
+- RocketDAOProtocol
+- RocketDAOProtocolProposals
+- RocketDAOProtocolActions
+- RocketDAOProtocolSettingsInflation
+- RocketDAOProtocolSettingsRewards
+- RocketDAOProtocolSettingsAuction
+- RocketDAOProtocolSettingsNode
+- RocketDAOProtocolSettingsNetwork
+- RocketDAOProtocolSettingsDeposit
+- RocketDAOProtocolSettingsMinipool
+
+#### **Version 1.1 Updates**
+- RocketMerkleDistributorMainnet
+- RocketDAONodeTrustedSettingsRewards
+- RocketSmoothingPool
+- RocketNodeDistributorFactory
+- RocketNodeDistributorDelegate
+- RocketMinipoolFactory
+
+#### **Version 1.2 Updates**
+- RocketMinipoolBase
+- RocketMinipoolBondReducer
+
+#### **Version 1.3 Updates**
+- RocketNetworkSnapshots
+- RocketNetworkVoting
+- RocketDAOProtocolSettingsProposals
+- RocketDAOProtocolVerifier
+- RocketDAOSecurity
+- RocketDAOSecurityActions
+- RocketDAOSecurityProposals
+- RocketDAOProtocolSettingsSecurity
+- RocketDAOProtocolProposal
+
+### **3. Utils**
+- AddressQueueStorage
+- AddressSetStorage
+
+---
+
+## Contribution Guide
+- Use this wiki as a centralized place to make detailed notes and review the contracts.
+- Each contract will have its own dedicated page for analysis.
+- Follow the order specified above for consistent organization.
+
+---
+
+## Next Steps
+1. Start with **RocketStorage**.
+2. Move sequentially through the list, making notes and documenting the functionality, patterns, and potential improvements for each contract.
+
+---
+
+Thank you for contributing to the Rocket Pool ecosystem!
+
