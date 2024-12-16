@@ -140,7 +140,8 @@ function initialize(address _guardian) external {
    - Failure to initialize could leave the contract in an unusable state.
 
 2. **Guardian Address**:
-   - A valid and trusted guardian address must be provided during initialization.
+   - A valid and trusted ( multi-signature wallet) guardian address must be provided during initialization.
+
 
 3. **Deployment Workflow**:
    - Call the `initialize` function as part of the deployment script or manually via a transaction tool like Remix or Hardhat.
@@ -178,3 +179,9 @@ The storage initialization process ensures that the `RocketStorage` contract is 
 
 ## Summary
 `RocketStorage` provides a flexible and extensible data storage mechanism for the Rocket Pool protocol, ensuring secure and efficient management of on-chain data. Its design prioritizes modularity, access control, and cost-effective storage, making it a crucial component of the decentralized Ethereum ecosystem.
+
+
+## Questions
+
+1.  Where is the "Deploying from:" address generated
+
