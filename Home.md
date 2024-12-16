@@ -9,7 +9,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 ## Table of Contents
 
 ### **1. Storage**
-- RocketStorage
+- [RocketStorage](./RocketStorage.md)
 
 ### **2. Network Contracts**
 #### **Vault**
