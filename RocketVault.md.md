@@ -1,6 +1,6 @@
 # RocketVault Overview
 
-## 1. Contract Overview
+## 1. Overview
 The ```RocketVault``` contract is a Solidity-based vault system designed for secure storage and management of both **ETH** and **ERC-20 tokens**. It is a core part of the Rocket Pool contract architecture providing security, transparency, and immutability to Eth and token storage.  
 
 ---
@@ -81,7 +81,6 @@ The **RocketVault** is utilized during the depositing, storing, and withdrawal p
 - These rewards are held before being distributed to **network contracts** or **users**.
 
 
-
 ### Withdrawals:
 - When a user or network contract requests to **unstake** or **withdraw** ETH or tokens, the RocketVault releases the appropriate amount using functions like `withdrawEther` or `withdrawToken`.
 - This ensures the **integrity** of stored funds while validating the withdrawal request.
@@ -92,17 +91,18 @@ The **RocketVault** is utilized during the depositing, storing, and withdrawal p
 
 ---
 
-## 7. Key Considerations
+## 7 Architecture
+- **Inheritance**
+   - Inherits from `RocketBase` for common functionality across the RocketPool ecosystem.
+   - Implements `RocketVaultInterface` for adherence to the interface structure.
+   
+- **Libraries**:
+   - `SafeMath` (from OpenZeppelin) is used for secure arithmetic operations.
+   - `SafeERC20` ensures secure interactions with ERC-20 tokens.
 
-### Security:
-- **SafeMath** and **SafeERC20** libraries ensure operations are secure.
-- Immutability reduces the risk of vulnerabilities caused by upgrades.
+- **External Dependencies**:
+   - Uses interfaces like `IERC20Burnable`, `RocketVaultInterface`, and `RocketVaultWithdrawerInterface`.
 
-### Transparency:
-- Events log all important operations, ensuring transparency for external monitoring tools.
-
-### Efficiency:
-- The use of **mapping** ensures constant-time access to balances.
 
 ---
 
