@@ -13,7 +13,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 
 ### **2. Network Contracts**
 #### **Vault**
-- RocketVault
+- [RocketVault](./RocketVault.md)
 
 #### **Tokens**
 - RocketTokenDummyRPL
