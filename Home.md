@@ -15,6 +15,9 @@ This documentation is a work in progress, aiming to review and make notes on the
 #### **Vault**
 - [RocketVault](./RocketVault.md)
 
+#### **Base**
+- [RocketBase](./RocketBase.md)
+
 #### **Tokens**
 - RocketTokenDummyRPL
 - RocketTokenRETH
