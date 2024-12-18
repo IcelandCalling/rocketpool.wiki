@@ -44,29 +44,18 @@ The primary goal of the `RocketBase` contract is to serve as a foundational abst
 1. **Constants and Variables**
    - Defines foundational constants like `calcBase` and important state variables like `rocketStorage`.
 
-2. **Modifiers**
-   - Implements access control logic to enforce security and contract hierarchy.
-
-3. **Constructor**
-   - Ensures the `RocketStorage` reference is correctly initialized during deployment.
-
----
-
-## Important Functions
-
-1. **Constructor**
-   ```solidity
-   constructor(RocketStorageInterface _rocketStorage) {
-       rocketStorage = _rocketStorage;
-   }
-   ```
-   - Initializes the `rocketStorage` variable to ensure the contract has access to shared storage.
-
 2. **Modifiers**  "gatekeepers"
    - Enforce security rules, such as checking for the latest contract version or ensuring only registered contracts can call specific functions.
 
 3. **Methods**    "workhorses"
    - Execute the core logic and actions of the contract after passing modifier checks.
+
+4. **Constructor**
+   - Ensures the `RocketStorage` reference is correctly initialized during deployment.
+
+---
+
+
 ---
 
 ## Events
@@ -74,7 +63,7 @@ This contract does not define events, as its purpose is to provide base function
 
 ---
 
-## Security Considerations
+## Security 
 
 1. **Access Control**
    - Implements robust access control through modifiers like `onlyLatestContract` and `onlyRegisteredNetworkContract`.
@@ -96,6 +85,7 @@ This contract does not define events, as its purpose is to provide base function
 
 This abstract contract ensures a modular and scalable architecture for the Rocket Pool ecosystem, enabling seamless upgrades and feature additions.
 
+--- 
 # Abstract Contract and Utilization of RocketBase
 
 ## Definition: Abstract Contract
