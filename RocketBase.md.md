@@ -1,4 +1,4 @@
-# Solidity Smart Contract Overview: RocketBase
+# RocketBase: Overview
 
 ## Purpose
 The primary goal of the `RocketBase` contract is to serve as a foundational abstract contract for the Rocket Pool ecosystem. It provides base functionality, constants, and modifiers that other contracts within the system inherit and utilize. This ensures consistency, security, and standardization across the Rocket Pool protocol.
@@ -34,7 +34,7 @@ The primary goal of the `RocketBase` contract is to serve as a foundational abst
 ## Architecture
 
 ### **Inheritance**  (Parent Contract)
-- The `RocketBase` contract is **abstract**, meaning it cannot be deployed directly. It is designed to be inherited by other contracts within the Rocket Pool protocol, providing shared functionality and access control.  (See **Abstract Contract and Utilization of RocketBase**  Below)
+- The `RocketBase` contract is **abstract**, meaning it cannot be deployed directly. It is designed to be inherited by other contracts within the Rocket Pool protocol, providing shared functionality and access control.  (See **Abstract Contracts**  Below)
 
 ### **External Dependencies**
 - **RocketStorageInterface**
@@ -52,9 +52,6 @@ The primary goal of the `RocketBase` contract is to serve as a foundational abst
 
 4. **Constructor**
    - Ensures the `RocketStorage` reference is correctly initialized during deployment.
-
----
-
 
 ---
 
@@ -84,32 +81,6 @@ This contract does not define events, as its purpose is to provide base function
 - Interact with centralized storage (`RocketStorage`) in a secure and consistent manner.
 
 This abstract contract ensures a modular and scalable architecture for the Rocket Pool ecosystem, enabling seamless upgrades and feature additions.
-
---- 
-# Abstract Contract and Utilization of RocketBase
-
-## Definition: Abstract Contract
-An **abstract contract** in Solidity is a contract that is not fully implemented and cannot be deployed directly to the blockchain. It typically includes function signatures without corresponding implementations or contains incomplete logic. Abstract contracts act as blueprints for derived contracts, ensuring that inheriting contracts implement required functionality.
-
-### Key Characteristics
-- **Cannot be instantiated:** Abstract contracts are designed to be inherited and cannot be deployed directly.
-- **Function declarations:** May include function signatures that must be implemented by derived contracts.
-- **Shared logic:** Can provide shared state variables, constants, and partially implemented functions.
-
-### Example
-```solidity
-abstract contract AbstractExample {
-    uint256 public exampleValue;
-
-    // Function signature without implementation
-    function exampleFunction() public virtual;
-
-    // Partially implemented function
-    function setExampleValue(uint256 _value) public {
-        exampleValue = _value;
-    }
-}
-```
 
 ---
 
@@ -154,3 +125,29 @@ abstract contract AbstractExample {
 
 In summary, `RocketBase` is a crucial component that ensures reliability, security, and ease of development within the Rocket Pool protocol, even though it is not directly deployed to the network.
 
+---
+
+# Abstract Contracts 
+
+## Definition: Abstract Contract
+An **abstract contract** in Solidity is a contract that is not fully implemented and cannot be deployed directly to the blockchain. It typically includes function signatures without corresponding implementations or contains incomplete logic. Abstract contracts act as blueprints for derived contracts, ensuring that inheriting contracts implement required functionality.
+
+### Key Characteristics
+- **Cannot be instantiated:** Abstract contracts are designed to be inherited and cannot be deployed directly.
+- **Function declarations:** May include function signatures that must be implemented by derived contracts.
+- **Shared logic:** Can provide shared state variables, constants, and partially implemented functions.
+
+### Example
+```solidity
+abstract contract AbstractExample {
+    uint256 public exampleValue;
+
+    // Function signature without implementation
+    function exampleFunction() public virtual;
+
+    // Partially implemented function
+    function setExampleValue(uint256 _value) public {
+        exampleValue = _value;
+    }
+}
+```
