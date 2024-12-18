@@ -19,7 +19,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 - [RocketBase](./RocketBase.md)
 
 #### **Tokens**
-- RocketTokenDummyRPL
+- [RocketTokenDummyRPL](./RocketTokenDummyRPL.md)
 - RocketTokenRETH
 - RocketTokenRPL
 
