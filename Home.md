@@ -114,3 +114,4 @@ This documentation is a work in progress, aiming to review and make notes on the
 
 Thank you for contributing to the Rocket Pool ecosystem!
 
+[Solidity Smart Contract Analysis Prompt](./Solidity Smart Contract Analysis.md)
