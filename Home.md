@@ -51,7 +51,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 - RocketNodeStaking
 
 #### **DAOs**
-- RocketDAOProposal
+- [RocketDAOProposal](./RocketDAOProposal.md)
 - RocketDAONodeTrusted
 - RocketDAONodeTrustedProposals
 - RocketDAONodeTrustedActions
