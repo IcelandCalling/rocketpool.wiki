@@ -20,7 +20,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 
 #### **Tokens**
 - [RocketTokenDummyRPL](./RocketTokenDummyRPL.md)
-- RocketTokenRETH
+- [RocketTokenRETH](./RocketTokenRETH.md)
 - [RocketTokenRPL](./RocketTokenRPL.md)
 
 #### **Auction**
