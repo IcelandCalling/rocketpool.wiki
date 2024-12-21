@@ -21,7 +21,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 #### **Tokens**
 - [RocketTokenDummyRPL](./RocketTokenDummyRPL.md)
 - RocketTokenRETH
-- RocketTokenRPL
+- [RocketTokenRPL](./RocketTokenRPL.md)
 
 #### **Auction**
 - RocketAuctionManager
