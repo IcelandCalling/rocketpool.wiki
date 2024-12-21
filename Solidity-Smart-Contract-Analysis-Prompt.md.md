@@ -30,28 +30,28 @@ You are tasked with analyzing a provided Solidity smart contract (.sol file). Us
 
 #### 4. Functions, Methods, and Modifiers: List all in the following format
 
-##### Functions
+##### Functions table
 
 | Name        | Description | Purpose                  |
 | ----------- | ----------- | ------------------------ |
 | `functionA` | Brief Desc  | Primary Functionality    |
 | `functionB` | Brief Desc  | Supporting Functionality |
 
-##### Methods
+##### Methods Table
 
 | Name      | Description | Purpose               |
 | --------- | ----------- | --------------------- |
 | `methodA` | Brief Desc  | Purpose in the System |
 | `methodB` | Brief Desc  | Helper Methodology    |
 
-##### Modifiers
+##### Modifiers Table
 
 | Name        | Description | Purpose                  |
 | ----------- | ----------- | ------------------------ |
 | `modifierA` | Brief Desc  | Restrict Access to Admin |
 | `modifierB` | Brief Desc  | Validate Preconditions   |
 
-#### 5. Events
+#### 5. Events Table
 
 - **Emitted Events**: List all events defined in the contract, their triggers, and intended purposes.
 
@@ -69,8 +69,4 @@ You are tasked with analyzing a provided Solidity smart contract (.sol file). Us
 - **Integration**: Describe how the contract interacts within a larger system or application.
 - **Dev Interaction**: Explain how I, as the contract deplorer, am expected to use the contract (e.g., interface calls).
 
-
-#### 9. Visualization
-
-- **When Necessary**: If the contract involves complex data flows, interactions, or dependencies, include a visual representation to clarify its operation. Examples might include flowcharts or diagrams depicting data flow through related contracts. For instance, analyzing `RocketStorage.sol` could benefit from a diagram showing how data interacts across its associated contracts.
 
