@@ -27,7 +27,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 - RocketAuctionManager
 
 #### **Deposit**
-- RocketDepositPool
+- [RocketDepositPool](./RocketDepositPool.md)
 
 #### **Minipool**
 - RocketMinipoolDelegate
