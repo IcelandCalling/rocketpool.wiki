@@ -57,18 +57,20 @@ This documentation is a work in progress, aiming to review and make notes on the
 - [RocketDAONodeTrustedActions](./RocketDAONodeTrustedActions.md)
 - [RocketDAONodeTrustedUpgrade](./RocketDAONodeTrustedUpgrade.md)
 - [RocketDAONodeTrustedSettingsMembers](./RocketDAONodeTrustedSettingsMembers.md)
-- [RocketDAONodeTrustedSettingsProposals](./RocketDAONodeTrustedSettingsProposals.md)
-- [RocketDAONodeTrustedSettingsMinipool](./RocketDAONodeTrustedSettingsMinipool.md)
-- [RocketDAOProtocol](./RocketDAOProtocol.md)
-- [RocketDAOProtocolProposals](./RocketDAOProtocolProposals.md)
-- [RocketDAOProtocolActions](./RocketDAOProtocolActions.md)
-- [RocketDAOProtocolSettingsInflation](./RocketDAOProtocolSettingsInflation.md)
-- [RocketDAOProtocolSettingsRewards](./RocketDAOProtocolSettingsRewards.md)
-- [RocketDAOProtocolSettingsAuction](./RocketDAOProtocolSettingsAuction.md)
-- [RocketDAOProtocolSettingsNode](./RocketDAOProtocolSettingsNode.md)
-- [RocketDAOProtocolSettingsNetwork](./RocketDAOProtocolSettingsNetwork.md)
-- [RocketDAOProtocolSettingsDeposit](./RocketDAOProtocolSettingsDeposit.md)
-- [RocketDAOProtocolSettingsMinipool](./RocketDAOProtocolSettingsMinipool.md)
+- RocketDAONodeTrustedSettingsProposals
+- RocketDAONodeTrustedSettingsMinipool
+- RocketDAOProtocol
+- RocketDAOProtocolProposals
+- RocketDAOProtocolActions
+- RocketDAOProtocolSettingsInflation
+- RocketDAOProtocolSettingsRewards
+- RocketDAOProtocolSettingsAuction
+- RocketDAOProtocolSettingsNode
+- RocketDAOProtocolSettingsNetwork
+- RocketDAOProtocolSettingsDeposit
+- RocketDAOProtocolSettingsMinipool
+
+
 
 
 
