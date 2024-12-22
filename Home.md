@@ -61,7 +61,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 - [RocketDAONodeTrustedSettingsMinipool](./RocketDAONodeTrustedSettingsMinipool)
 - [RocketDAOProtocol](./RocketDAOProtocol.md)
 - [RocketDAOProtocolProposals](./RocketDAOProtocolProposals.md)
-- RocketDAOProtocolActions
+- [RocketDAOProtocolActions](./RocketDAOProtocolActions.md)
 - RocketDAOProtocolSettingsInflation
 - RocketDAOProtocolSettingsRewards
 - RocketDAOProtocolSettingsAuction
