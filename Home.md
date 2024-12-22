@@ -59,7 +59,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 - [RocketDAONodeTrustedSettingsMembers](./RocketDAONodeTrustedSettingsMembers.md)
 - [RocketDAONodeTrustedSettingsProposals](./RocketDAONodeTrustedSettingsProposals.md)
 - [RocketDAONodeTrustedSettingsMinipool](./RocketDAONodeTrustedSettingsMinipool)
-- RocketDAOProtocol
+- [RocketDAOProtocol](./RocketDAOProtocol.md)
 - RocketDAOProtocolProposals
 - RocketDAOProtocolActions
 - RocketDAOProtocolSettingsInflation
