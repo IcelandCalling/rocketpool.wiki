@@ -58,7 +58,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 - [RocketDAONodeTrustedUpgrade](./RocketDAONodeTrustedUpgrade.md)
 - [RocketDAONodeTrustedSettingsMembers](./RocketDAONodeTrustedSettingsMembers.md)
 - [RocketDAONodeTrustedSettingsProposals](./RocketDAONodeTrustedSettingsProposals.md)
-- RocketDAONodeTrustedSettingsMinipool
+- [RocketDAONodeTrustedSettingsMinipool](./RocketDAONodeTrustedSettingsMinipool)
 - RocketDAOProtocol
 - RocketDAOProtocolProposals
 - RocketDAOProtocolActions
