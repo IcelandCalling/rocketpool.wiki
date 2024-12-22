@@ -39,18 +39,39 @@
 <li><code inline="">RocketDAONodeTrustedUpgradeInterface</code>: Interface for this contract's core functionalities.</li>
 </ul>
 <hr>
-<h2>4. Functions, Methods, and Modifiers</h2>
-<h3>Functions Table:</h3>
+<h2>
+<!--EndFragment-->
+## 4. Functions, Methods, and Modifiers
 
-Name | Description | Purpose
--- | -- | --
-upgrade | Primary function for performing upgrades or additions. | Executes different upgrade-related actions.
-_upgradeContract | Internal function for upgrading an existing contract. | Replaces a network contract implementation.
-_addContract | Internal function for adding a new network contract. | Registers a new contract with the system.
-_upgradeABI | Internal function for updating an existing contract ABI. | Updates the ABI of a network contract.
-_addABI | Internal function for adding a new ABI. | Registers a new ABI for a name.
+### Functions Table
 
+| Name               | Description                              | Purpose                          |
+|--------------------|------------------------------------------|----------------------------------|
+| `upgrade`          | Main entry point for upgrades            | Central upgrade mechanism        |
+| `_upgradeContract` | Internal method to upgrade contracts     | Encapsulates upgrade logic       |
+| `_addContract`     | Adds new contracts to the system         | System extensibility             |
+| `_upgradeABI`      | Updates ABI for existing contracts       | ABI management                   |
+| `_addABI`          | Adds ABI for new contracts               | Enhances system compatibility    |
 
+### Modifiers Table
+
+| Name                  | Description                           | Purpose                          |
+|-----------------------|---------------------------------------|----------------------------------|
+| `onlyLatestContract`  | Ensures interaction with latest DAO   | Access control                   |
+
+---
+
+## 5. Events Table
+
+| Event Name          | Trigger                          | Purpose                          |
+|---------------------|----------------------------------|----------------------------------|
+| `ContractUpgraded`  | Contract upgrade completed       | Logs upgrade details             |
+| `ContractAdded`     | New contract added              | Logs addition of new contract    |
+| `ABIUpgraded`       | ABI upgrade completed           | Tracks ABI updates               |
+| `ABIAdded`          | New ABI added                   | Tracks new ABI introductions     |
+
+</body>
+</html>
 <hr>
 <h2>6. Security Considerations</h2>
 <h3>Mechanisms:</h3>
