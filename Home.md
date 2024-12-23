@@ -66,7 +66,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 - [RocketDAOProtocolSettingsRewards](./RocketDAOProtocolSettingsRewards.md)
 - [RocketDAOProtocolSettingsAuction](./RocketDAOProtocolSettingsAuction.md)
 - [RocketDAOProtocolSettingsNode](./RocketDAOProtocolSettingsNode.md)
-- RocketDAOProtocolSettingsNetwork
+- [RocketDAOProtocolSettingsNetwork](./RocketDAOProtocolSettingsNetwork.md)
 - RocketDAOProtocolSettingsDeposit
 - RocketDAOProtocolSettingsMinipool
 
