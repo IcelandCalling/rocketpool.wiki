@@ -119,7 +119,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 Thank you for contributing to the Rocket Pool ecosystem!
 
 ### **1. LLM Prompt**
-[Solidity Smart Contract Analysis Prompt](./Solidity%20Smart%20Contract%20Analysis.md)
+- [Solidity Smart Contract Analysis Prompt](./Solidity%20Smart%20Contract%20Analysis.md)
 
-- [Manual Configurations - Post-Deployment](./Manual Configurations - Post-Deployment.md)
-
+### **2. Manual Configuration**
+- [Manual Configurations - Post-Deployment](./ManualConfigurations-Post-Deployment.md.md)
