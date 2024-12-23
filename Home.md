@@ -64,7 +64,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 - [RocketDAOProtocolActions](./RocketDAOProtocolActions.md)
 - [RocketDAOProtocolSettingsInflation](./RocketDAOProtocolSettingsInflation.md)
 - [RocketDAOProtocolSettingsRewards](./RocketDAOProtocolSettingsRewards.md)
-- RocketDAOProtocolSettingsAuction
+- [RocketDAOProtocolSettingsAuction](./RocketDAOProtocolSettingsAuction.md)
 - RocketDAOProtocolSettingsNode
 - RocketDAOProtocolSettingsNetwork
 - RocketDAOProtocolSettingsDeposit
