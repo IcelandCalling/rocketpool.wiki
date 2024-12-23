@@ -68,7 +68,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 - [RocketDAOProtocolSettingsNode](./RocketDAOProtocolSettingsNode.md)
 - [RocketDAOProtocolSettingsNetwork](./RocketDAOProtocolSettingsNetwork.md)
 - [RocketDAOProtocolSettingsDeposit](./RocketDAOProtocolSettingsDeposit.md)
-- RocketDAOProtocolSettingsMinipool
+- [RocketDAOProtocolSettingsMinipool](./RocketDAOProtocolSettingsMinipool.md)
 
 
 
