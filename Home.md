@@ -121,4 +121,5 @@ Thank you for contributing to the Rocket Pool ecosystem!
 ### **1. LLM Prompt**
 [Solidity Smart Contract Analysis Prompt](./Solidity%20Smart%20Contract%20Analysis.md)
 
+- [Manual Configurations - Post-Deployment](./Manual Configurations - Post-Deployment.md)
 
