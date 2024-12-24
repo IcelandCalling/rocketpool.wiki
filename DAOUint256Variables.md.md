@@ -36,7 +36,7 @@
 
 ---
 
-## **Contracts in `dao/protocol`**
+## **Contracts in `dao/node/protocol`**
 
 ### **RocketDAOProtocolSettingsAuction.sol**
 ##### Variables with **default settings**:
