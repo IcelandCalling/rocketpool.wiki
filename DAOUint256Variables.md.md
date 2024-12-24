@@ -1,9 +1,9 @@
-### Contracts in `dao/node/trusted`
+## Contracts in `dao/node/ (trusted)`
 
-#### **RocketDAONodeTrustedSettings.sol**
+### **RocketDAONodeTrustedSettings.sol**
 - No explicit uint256 variables defined.
 
-#### **RocketDAONodeTrustedSettingsMembers.sol**
+### **RocketDAONodeTrustedSettingsMembers.sol**
 ##### Variables with **default settings**:
 - `members.quorum`: Default 0.51 ether.
 - `members.rplbond`: Default 1750 ether.
@@ -15,7 +15,7 @@
 
 ##### Variables with **no initial value**: None.
 
-#### **RocketDAONodeTrustedSettingsMinipool.sol**
+### **RocketDAONodeTrustedSettingsMinipool.sol**
 ##### Variables with **default settings**:
 - `minipool.scrub.period`: Default 12 hours.
 - `minipool.promotion.scrub.period`: Default 3 days.
@@ -26,19 +26,19 @@
 
 ##### Variables with **no initial value**: None.
 
-#### **RocketDAONodeTrustedSettingsProposals.sol**
+### **RocketDAONodeTrustedSettingsProposals.sol**
 ##### Variables with **no initial value**:
 - Proposal-related settings, such as voting times or execution windows, may need initialization. However, specific uint256 variables are not detailed in the available document.
 
-#### **RocketDAONodeTrustedSettingsRewards.sol**
+### **RocketDAONodeTrustedSettingsRewards.sol**
 ##### Variables with **no initial value**:
 - Specific uint256 variables for rewards settings are not explicitly detailed but might require initialization.
 
 ---
 
-### **Contracts in `dao/protocol`**
+## **Contracts in `dao/protocol`**
 
-#### **RocketDAOProtocolSettingsAuction.sol**
+### **RocketDAOProtocolSettingsAuction.sol**
 ##### Variables with **default settings**:
 - `auction.lot.value.minimum`: Default 1 ether.
 - `auction.lot.value.maximum`: Default 10 ether.
@@ -48,7 +48,7 @@
 
 ##### Variables with **no initial value**: None.
 
-#### **RocketDAOProtocolSettingsDeposit.sol**
+### **RocketDAOProtocolSettingsDeposit.sol**
 ##### Variables with **default settings**:
 - `deposit.minimum`: Default 0.01 ether.
 - `deposit.pool.maximum`: Default 16 ether.
@@ -58,14 +58,14 @@
 ##### Variables with **no initial value**:
 - `deposit.assign.socialised.maximum`.
 
-#### **RocketDAOProtocolSettingsInflation.sol**
+### **RocketDAOProtocolSettingsInflation.sol**
 ##### Variables with **default settings**:
 - `rpl.inflation.interval.rate`: Default 5%.
 - `rpl.inflation.interval.start`: Default 0.
 
 ##### Variables with **no initial value**: None.
 
-#### **RocketDAOProtocolSettingsMinipool.sol**
+### **RocketDAOProtocolSettingsMinipool.sol**
 ##### Variables with **default settings**:
 - `minipool.launch.timeout`: Default 2 days.
 - `minipool.maximum.count`: Default 100.
@@ -73,7 +73,7 @@
 ##### Variables with **no initial value**:
 - `minipool.user.distribute.window.length`.
 
-#### **RocketDAOProtocolSettingsNetwork.sol**
+### **RocketDAOProtocolSettingsNetwork.sol**
 ##### Variables with **default settings**:
 - `network.consensus.threshold`: Default 0.51 ether.
 - `network.submit.balances.frequency`: Default 1 day.
@@ -86,14 +86,14 @@
 ##### Variables with **no initial value**:
 - `network.reth.collateral.target`.
 
-#### **RocketDAOProtocolSettingsRewards.sol**
+### **RocketDAOProtocolSettingsRewards.sol**
 ##### Variables with **default settings**:
 - `rewards.claims.periods`: Default 7 days.
 
 ##### Variables with **no initial value**:
 - `rewards.claims.group.amount` (e.g., `rocketClaimTrustedNode`, `rocketClaimDAO`, `rocketClaimNode`).
 
-#### **RocketDAOProtocolSettingsSecurity.sol**
+### **RocketDAOProtocolSettingsSecurity.sol**
 ##### Variables with **default settings**:
 - `members.quorum`: Default 0.51 ether.
 - `proposal.vote.time`: Default 3 days.
