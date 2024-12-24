@@ -1,26 +1,57 @@
 # RocketDAONodeTrusted Contract 
 
-# Functions to Configure During Bootstrap Mode in `RocketDAONodeTrusted`
+## Functions to Configure During Bootstrap Mode in `RocketDAONodeTrusted`
 
 Below is a list of functions in the `RocketDAONodeTrusted` contract that require configuration during **bootstrap mode**:
 
 ## 1. `bootstrapMember`
 - **Description:** Adds a new member to the DAO.
+  - The minimum number of members required by the DAO is 3.
 - **Parameters:**
   - `_id`: A unique identifier for the new member.
   - `_url`: Metadata URL for the member (e.g., a node status or information URL).
-  - `_nodeAddress`: The Ethereum address of the node to be added.
-- **Purpose:** Initialize the DAO with its initial members.
+  - `_nodeAddress`: The Ethereum address of the new member’s registered node.
+
+## Adding a DAO Member in Bootstrap Mode
+
+
+### Step 1: Input Parameters
+In Remix, enter the values into the fields for the `bootstrapMember` function:
+- `_id`: `"Node1"`
+- `_url`: `"https://node1.example.com"`
+- `_nodeAddress`: `"0x1234...abcd"`
+
+### Step 2: Execute the Function
+- Use the **guardian address** to send the transaction.
+- Confirm the transaction in your connected wallet (e.g., MetaMask).
+
+### Step 3: Verify the Member Addition
+- Use the `getMemberIsValid` function to confirm the new member’s status:
+  - Input the `_nodeAddress`.
+  - If successful, it should return `true`.
+- You can also check the total number of members with the `getMemberCount` function.
+
+
+
 
 ---
 
 ## 2. `bootstrapSettingUint`
 - **Description:** Configures a `uint256` setting in the DAO.
 - **Parameters:**
-  - `_settingContractName`: The name of the contract where the setting resides (e.g., `rocketDAONodeTrustedSettingsMembers`).
-  - `_settingPath`: The path to the specific setting.
-  - `_value`: The new value to be set.
+  - `_settingContractName`: The name of the contract where the setting resides.
+  - `_settingPath`: The path to the specific setting. 
+  - `_value`: The new value to be set.  
 - **Purpose:** Set numeric governance parameters, such as the RPL bond amount.
+
+ ### Example: Setting RPL Bond
+   - _settingContractName: "rocketDAONodeTrustedSettingsMembers"
+   - _settingPath: "rplBondAmount"
+   - _value: 100
+
+
+- [DAO uint256 variables](./DAO Uint256Variables)
+
 
 ---
 
