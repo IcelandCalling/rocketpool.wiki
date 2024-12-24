@@ -50,8 +50,7 @@ In Remix, enter the values into the fields for the `bootstrapMember` function:
    - _value: 100
 
 
-- [DAO uint256 variables](./DAO Uint256Variables)
-
+- [DAO uint256 variables](./DAOUint256Variables.md)
 
 ---
 
