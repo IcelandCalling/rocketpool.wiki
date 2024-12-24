@@ -16,7 +16,7 @@
 - The node address must be a registered node within the Rocket Pool network.
 
 
-## Guardians
+- [Guardian](./Guardian.md)
 
 - Privileged role with specific authority during the initial or transitional phases of the DAO's operation
 
