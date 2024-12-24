@@ -1,0 +1,1 @@
+- Privileged role with specific authority during the initial or transitional phases of the DAO's operation
