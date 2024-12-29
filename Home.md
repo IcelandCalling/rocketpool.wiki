@@ -32,7 +32,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 #### **Minipool**
 - [RocketMinipoolDelegate](./RocketMinipoolDelegate.md)
 - [RocketMinipoolManager](./RocketMinipoolManager.md)
-- RocketMinipoolQueue
+- [RocketMinipoolQueue](./RocketMinipoolQueue.md)
 - RocketMinipoolPenalty
 
 #### **Network**
