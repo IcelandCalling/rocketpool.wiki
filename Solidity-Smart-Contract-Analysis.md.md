@@ -7,7 +7,7 @@ You are tasked with analyzing a provided Solidity smart contract (.sol file). Us
 **Instructions:**
 
 1. Follow the outlined sections below to ensure all aspects of the contract are covered.
-2. Format the response in Markdown (.md) to enable easy copying to GitHub.
+2. Do not use the canvas, but write the response in .md code for easy copying to GitHub. 
 3. Provide clear and concise information in each section to enhance understanding.
 
 ## Sections to Include:
