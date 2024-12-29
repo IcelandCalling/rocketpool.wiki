@@ -33,7 +33,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 - [RocketMinipoolDelegate](./RocketMinipoolDelegate.md)
 - [RocketMinipoolManager](./RocketMinipoolManager.md)
 - [RocketMinipoolQueue](./RocketMinipoolQueue.md)
-- RocketMinipoolPenalty
+- [RocketMinipoolPenalty](./RocketMinipoolPenalty.md)
 
 #### **Network**
 - RocketNetworkBalances
