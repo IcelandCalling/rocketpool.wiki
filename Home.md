@@ -30,7 +30,7 @@ This documentation is a work in progress, aiming to review and make notes on the
 - [RocketDepositPool](./RocketDepositPool.md)
 
 #### **Minipool**
-- RocketMinipoolDelegate
+- [RocketMinipoolDelegate](./RocketMinipoolDelegate.md)
 - RocketMinipoolManager
 - RocketMinipoolQueue
 - RocketMinipoolPenalty
