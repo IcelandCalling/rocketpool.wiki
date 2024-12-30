@@ -36,8 +36,8 @@ This documentation is a work in progress, aiming to review and make notes on the
 - [RocketMinipoolPenalty](./RocketMinipoolPenalty.md)
 
 #### **Network**
-- [RocketNetworkBalances](./RocketNetworkBalances)
-- RocketNetworkFees
+- [RocketNetworkBalances](./RocketNetworkBalances.md)
+- [RocketNetworkFees](./RocketNetworkFees.md)
 - RocketNetworkPrices
 - RocketNetworkPenalties
 
