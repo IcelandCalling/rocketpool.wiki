@@ -131,5 +131,4 @@ Emitted Events: List all events defined in the contract, their triggers, and int
 - **Dev Interaction**: Explain how I, as the contract deployer, am expected to use the contract (e.g., interface calls).
 
 ## Note
-The response must be formatted in Markdown code (.md) to ensure compatibility with wikis and GitHub.
-
+The response must be formatted in Markdown code (No Canvas) so I can easily copy the code to my wiki.
