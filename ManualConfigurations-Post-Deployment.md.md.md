@@ -1,6 +1,6 @@
 ### Scripts
 
-- [hardhat contract deployment](./hardhatContractDeployment)
+- [hardhat contract deployment](./hardhatContractDeployment.md)
 
 - [pdaobootstrap](./pdaobootstarp.js)
 
