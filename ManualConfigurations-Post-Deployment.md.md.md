@@ -2,7 +2,7 @@
 
 - [hardhat contract deployment](./hardhatContractDeployment)
 
-- [pdao](./pdao.js)
+- [pdaobootstrap](./pdaobootstarp.js)
 
 - [mintRPL](./mint)
 
