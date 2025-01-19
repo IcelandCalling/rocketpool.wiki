@@ -1,5 +1,6 @@
 ### Scripts
 
+- [hardhat contract deployment](./hardhatContractDeployment)
 - [pdao](./pdao.js)
 
 - [deposit.js](./depositjs.md)
