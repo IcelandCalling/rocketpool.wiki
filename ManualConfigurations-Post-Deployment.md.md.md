@@ -8,6 +8,8 @@
 
 - [deposit.js](./depositjs.md)
 
+- [join](./join.md)
+
 - [Bootstrap Mode](./BootstrapMode.md)
 
 - [Guardian](./Guardian.md)
