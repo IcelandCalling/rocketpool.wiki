@@ -4,7 +4,7 @@
 
 - [pdao](./pdao.js)
 
-- [mint RPL](./(mint)
+- [mintRPL](./mint)
 
 - [deposit.js](./depositjs.md)
 
