@@ -8,5 +8,9 @@ Location:  rocketpool/Peteris/pdaobootstrap/pdaobootstrap.js
 - privateKey Deployed From private key
 - Ephemery ChainID 
 
+## Run Script
 
+```
+node pdaobootstrap.js
+```
 
